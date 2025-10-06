@@ -1,0 +1,59 @@
+/* Font and color base */
+body {
+  font-family: 'Inter', sans-serif;
+}
+
+/* Hero Background */
+.hero-bg {
+  background-color: #FFF0F3;
+  clip-path: polygon(0 0, 100% 0, 100% 90%, 0 100%);
+}
+
+/* Responsive hero shape */
+@media (max-width: 1024px) {
+  .hero-bg {
+    clip-path: polygon(0 0, 100% 0, 100% 95%, 0 100%);
+  }
+}
+
+/* Feature Card Styles */
+.card {
+  background: #fff;
+  padding: 2rem;
+  border-radius: 24px;
+  border: 1px solid #e5e7eb;
+  box-shadow: 0 10px 30px -5px rgba(0, 0, 0, 0.05);
+  text-align: center;
+  transition: all 0.3s ease;
+  min-height: 400px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.card:hover {
+  box-shadow: 0 20px 40px -10px rgba(0, 0, 0, 0.08);
+}
+
+.card img {
+  width: 8rem;
+  height: 8rem;
+  object-fit: contain;
+  margin-bottom: 1rem;
+}
+
+.card h3 {
+  font-size: 24px;
+  font-weight: 700;
+  color: #1F2937;
+  margin-top: 1rem;
+  margin-bottom: 0.5rem;
+}
+
+.card p {
+  font-size: 16px;
+  color: #4B5563;
+}
+footer {
+  display: none;
+}
